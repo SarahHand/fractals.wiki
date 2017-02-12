@@ -4,6 +4,7 @@ Welcome to our Fractals project. This purpose of this project is to write a Java
 ## Fractals that can be viewed
 This program currently supports viewing the following types of fractals:
 * Mandelbrot Set
+* Julia Set
 
 ## Technologies Used
 This program uses the following Java technologies:
